@@ -1,0 +1,73 @@
+[project]
+name = "kairo"
+version = "0.1.0"
+description = "Enterprise Agentic RAG System"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    # --- CORE API & WEB FRAMEWORK ---
+    "fastapi",
+    "uvicorn[standard]",
+    "python-dotenv",
+    "requests",
+    "streamlit",
+    "numpy",
+    "pytz",
+    "nest-asyncio",
+
+    # --- GOOGLE CLOUD PLATFORM (GCP) ---
+    "google-cloud-storage",
+    "google-cloud-aiplatform",
+    "google-cloud-discoveryengine",
+    "google-cloud-documentai",
+    "cloud-sql-python-connector[pg8000]",
+
+    # --- VECTOR DB & RETRIEVAL ---
+    "pinecone",
+    "flashrank",
+    "redis",
+    "sqlalchemy",
+    "pg8000",
+
+    # --- LANGCHAIN & AGENTIC ORCHESTRATION ---
+    "langchain",
+    "langgraph",
+    "langchain-google-vertexai",
+    "langchain-groq",
+    "langchain-community",
+    "langchain-openai",
+    "pydantic>=2.0.0",
+
+    # --- DATA INGESTION & OFFICE PARSING ---
+    "unstructured",
+    "python-pptx",
+    "python-docx",
+    "pypdf",
+    "beautifulsoup4",
+
+    # --- OBSERVABILITY & DISTRIBUTED TRACING ---
+    "langsmith",
+    "logfire[fastapi,requests]",
+    "loguru",
+
+    # --- GUARDRAILS ---
+    "nemoguardrails",
+    "langchain-nvidia-ai-endpoints",
+
+    # --- LLM GATEWAY ---
+    "portkey-ai",
+
+    # --- EVALUATION ---
+    "ragas",
+    "deepeval",
+    "langfuse",
+    "sentence-transformers",
+
+    # --- POSTGRES CHECKPOINTER (LANGGRAPH PERSISTENT MEMORY) ---
+    "psycopg[binary]",
+    "psycopg-pool",
+    "langgraph-checkpoint-postgres",
+]
+
+[tool.uv]
+package = false
