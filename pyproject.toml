@@ -1,72 +1,25 @@
+
 [project]
 name = "kairo"
 version = "0.1.0"
-description = "Enterprise Agentic RAG System"
-readme = "README.md"
+description = "Kairo - Enterprise Agentic RAG System"
 requires-python = ">=3.12"
 dependencies = [
-    # --- CORE API & WEB FRAMEWORK ---
-    "fastapi",
-    "uvicorn[standard]",
-    "python-dotenv",
-    "requests",
-    "streamlit",
-    "numpy",
-    "pytz",
-    "nest-asyncio",
+    "fastapi==0.115.12",
+    "uvicorn[standard]==0.34.2",
+    "jinja2==3.1.6",
+    "pydantic-settings==2.8.1",
+    "boto3==1.37.38",
+    "psycopg[binary,pool]==3.2.6",
+    "pypdf==5.4.0",
+    "python-docx==1.1.2",
+    "httpx==0.28.1",
+    "langgraph>=0.2,<2",
+    "pinecone>=5,<9",
+    "python-dotenv==1.0.1",
 
-    # --- GOOGLE CLOUD PLATFORM (GCP) ---
-    "google-cloud-storage",
-    "google-cloud-aiplatform",
-    "google-cloud-discoveryengine",
-    "google-cloud-documentai",
-    "cloud-sql-python-connector[pg8000]",
-
-    # --- VECTOR DB & RETRIEVAL ---
-    "pinecone",
-    "flashrank",
-    "redis",
-    "sqlalchemy",
-    "pg8000",
-
-    # --- LANGCHAIN & AGENTIC ORCHESTRATION ---
-    "langchain",
-    "langgraph",
-    "langchain-google-vertexai",
-    "langchain-groq",
-    "langchain-community",
-    "langchain-openai",
-    "pydantic>=2.0.0",
-
-    # --- DATA INGESTION & OFFICE PARSING ---
-    "unstructured",
-    "python-pptx",
-    "python-docx",
-    "pypdf",
-    "beautifulsoup4",
-
-    # --- OBSERVABILITY & DISTRIBUTED TRACING ---
-    "langsmith",
-    "logfire[fastapi,requests]",
-    "loguru",
-
-    # --- GUARDRAILS ---
-    "nemoguardrails",
-    "langchain-nvidia-ai-endpoints",
-
-    # --- LLM GATEWAY ---
-    "portkey-ai",
-
-    # --- EVALUATION ---
-    "ragas",
-    "deepeval",
-    "langfuse",
-    "sentence-transformers",
-
-    # --- POSTGRES CHECKPOINTER (LANGGRAPH PERSISTENT MEMORY) ---
-    "psycopg[binary]",
-    "psycopg-pool",
-    "langgraph-checkpoint-postgres",
+    # Observability
+    "glassflow-rius>=1.0,<2.0",
 ]
 
 [tool.uv]
