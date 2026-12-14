@@ -17,7 +17,6 @@ dependencies = [
     "langgraph>=0.2,<2",
     "pinecone>=5,<9",
     "python-dotenv==1.0.1",
-
     # Observability
     "glassflow-rius>=1.0,<2.0",
 ]
